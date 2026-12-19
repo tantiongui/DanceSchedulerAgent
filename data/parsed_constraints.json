@@ -1,0 +1,2040 @@
+{
+  "model": "qwen3-14b",
+  "total_songs": 54,
+  "total_remarks": 47,
+  "parsed_ok_count": 47,
+  "total_constraints": 47,
+  "constraints": [
+    {
+      "constraint_id": "C001",
+      "song_id": "S32",
+      "song_name": "Girl's Day - Expectation",
+      "type": "relative_order",
+      "priority": "soft",
+      "params": {
+        "relation": "before",
+        "reference_song_ids": [
+          "S52",
+          "S07"
+        ]
+      },
+      "raw_remark": "希望在adrenaline和loco之前",
+      "reason": "根據備註，希望在 'adrenaline'（S52）和 'loco'（S07）之前演出。"
+    },
+    {
+      "constraint_id": "C002",
+      "song_id": "S20",
+      "song_name": "BTS - DNA",
+      "type": "relative_order",
+      "priority": "soft",
+      "params": {
+        "relation": "after",
+        "reference_song_ids": [
+          "S38"
+        ]
+      },
+      "raw_remark": "希望在Magnetic 後面",
+      "reason": "希望在 'Magnetic' 之後演出，屬於軟性偏好"
+    },
+    {
+      "constraint_id": "C003",
+      "song_id": "S07",
+      "song_name": "ITZY - LOCO",
+      "type": "relative_order",
+      "priority": "soft",
+      "params": {
+        "relation": "before",
+        "reference_song_ids": [
+          "S12",
+          "S03"
+        ]
+      },
+      "raw_remark": "希望在2.0和Fame前面",
+      "reason": "根據備註，希望在「2.0」和「Fame」之前演出，因此使用 relative_order 約束，並標記為 soft 類型。"
+    },
+    {
+      "constraint_id": "C004",
+      "song_id": "S29",
+      "song_name": "XLOV - Biii:-P",
+      "type": "section_preference",
+      "priority": "soft",
+      "params": {
+        "section": "first_half_late"
+      },
+      "raw_remark": "希望能上半場偏後面",
+      "reason": "備註提到希望在上半場偏後面，屬於軟性偏好盡量滿足。"
+    },
+    {
+      "constraint_id": "C005",
+      "song_id": "S37",
+      "song_name": "Hearts2Hearts - RUDE!",
+      "type": "section_preference",
+      "priority": "soft",
+      "params": {
+        "section": "second_half_early"
+      },
+      "raw_remark": "希望下半場 可以下半場前面",
+      "reason": "備註提到希望在下半場前面，符合 'second_half_early' 的條件。"
+    },
+    {
+      "constraint_id": "C006",
+      "song_id": "S54",
+      "song_name": "JIHYO - Killin' Me Good",
+      "type": "time_after",
+      "priority": "hard",
+      "params": {
+        "time": "19:00"
+      },
+      "raw_remark": "19:00後",
+      "reason": "明確指定曲目需在 19:00 之後演出，屬於硬性約束。"
+    },
+    {
+      "constraint_id": "C007",
+      "song_id": "S22",
+      "song_name": "LE SSERAFIM - Smart",
+      "type": "time_after",
+      "priority": "hard",
+      "params": {
+        "time": "19:15"
+      },
+      "raw_remark": "7:15後",
+      "reason": "根據口語備註「7:15後」，轉換為24小時制為19:15，因此設定為硬性約束。"
+    },
+    {
+      "constraint_id": "C008",
+      "song_id": "S06",
+      "song_name": "TWICE - Feel Special",
+      "type": "time_after",
+      "priority": "hard",
+      "params": {
+        "time": "19:30"
+      },
+      "raw_remark": "19:30後",
+      "reason": "明確指定時間為19:30後，屬於硬性約束。"
+    },
+    {
+      "constraint_id": "C009",
+      "song_id": "S34",
+      "song_name": "Hearts2Hearts - Pretty Please",
+      "type": "time_after",
+      "priority": "hard",
+      "params": {
+        "time": "19:30"
+      },
+      "raw_remark": "19:30後",
+      "reason": "明確指定歌曲需在 19:30 之後演出，屬於硬性約束。"
+    },
+    {
+      "constraint_id": "C010",
+      "song_id": "S25",
+      "song_name": "Kickflip - Twenty",
+      "type": "time_after",
+      "priority": "hard",
+      "params": {
+        "time": "19:30"
+      },
+      "raw_remark": "19:30後",
+      "reason": "明確指定時間為19:30後，屬於硬性約束。"
+    },
+    {
+      "constraint_id": "C011",
+      "song_id": "S02",
+      "song_name": "GIRLSET - Tweak",
+      "type": "time_after",
+      "priority": "hard",
+      "params": {
+        "time": "19:30"
+      },
+      "raw_remark": "7:30後",
+      "reason": "根據口語備註「7:30後」，轉換為24小時制為19:30，因此設定為硬性約束。"
+    },
+    {
+      "constraint_id": "C012",
+      "song_id": "S12",
+      "song_name": "BTS - 2.0",
+      "type": "time_after",
+      "priority": "hard",
+      "params": {
+        "time": "19:30"
+      },
+      "raw_remark": "七點半後到中場前",
+      "reason": "七點半後對應 19:30，需作為硬性約束"
+    },
+    {
+      "constraint_id": "C013",
+      "song_id": "S12",
+      "song_name": "BTS - 2.0",
+      "type": "section_preference",
+      "priority": "hard",
+      "params": {
+        "section": "before_intermission"
+      },
+      "raw_remark": "七點半後到中場前",
+      "reason": "中場前為硬性約束，需拆出 section_preference"
+    },
+    {
+      "constraint_id": "C014",
+      "song_id": "S51",
+      "song_name": "BOYNEXTDOOR - Pretty U（Original: SEVENTEEN）",
+      "type": "time_after",
+      "priority": "hard",
+      "params": {
+        "time": "19:30"
+      },
+      "raw_remark": "19:30後",
+      "reason": "明確指定時間為 19:30 後，屬於硬性約束。"
+    },
+    {
+      "constraint_id": "C015",
+      "song_id": "S11",
+      "song_name": "ITZY - THAT'S A NO NO",
+      "type": "time_after",
+      "priority": "hard",
+      "params": {
+        "time": "19:30"
+      },
+      "raw_remark": "19:30以後",
+      "reason": "明確指定時間為19:30以後，屬於硬性約束。"
+    },
+    {
+      "constraint_id": "C016",
+      "song_id": "S14",
+      "song_name": "ARTMS - BURN",
+      "type": "time_after",
+      "priority": "hard",
+      "params": {
+        "time": "19:30"
+      },
+      "raw_remark": "7:30後 組員有打工",
+      "reason": "因組員有打工，必須在 7:30（即 19:30）之後安排演出"
+    },
+    {
+      "constraint_id": "C017",
+      "song_id": "S38",
+      "song_name": "ILLIT - Magnetic",
+      "type": "time_after",
+      "priority": "hard",
+      "params": {
+        "time": "19:30"
+      },
+      "raw_remark": "19:30後",
+      "reason": "明確指定時間為19:30後，屬於硬性約束。"
+    },
+    {
+      "constraint_id": "C018",
+      "song_id": "S47",
+      "song_name": "TXT - MOA Diary",
+      "type": "time_after",
+      "priority": "hard",
+      "params": {
+        "time": "19:30"
+      },
+      "raw_remark": "19:30後",
+      "reason": "明確指定歌曲需在 19:30 之後演出，屬於硬性約束。"
+    },
+    {
+      "constraint_id": "C019",
+      "song_id": "S01",
+      "song_name": "(G)I-DLE - 싫다고 말해 Put It Straight (Nightmare Ver.)",
+      "type": "relative_order",
+      "priority": "soft",
+      "params": {
+        "relation": "after",
+        "reference_song_ids": [
+          "S09",
+          "S06",
+          "S05",
+          "S45",
+          "S14"
+        ]
+      },
+      "raw_remark": "希望能在DOREMI, Feel Special, Whistle, Catch Catch, BURN 後",
+      "reason": "希望在指定歌曲之後演出"
+    },
+    {
+      "constraint_id": "C020",
+      "song_id": "S01",
+      "song_name": "(G)I-DLE - 싫다고 말해 Put It Straight (Nightmare Ver.)",
+      "type": "time_after",
+      "priority": "hard",
+      "params": {
+        "time": "19:40"
+      },
+      "raw_remark": "組員實驗課需要19:40後",
+      "reason": "因組員實驗課需要，必須在19:40之後演出"
+    },
+    {
+      "constraint_id": "C021",
+      "song_id": "S04",
+      "song_name": "tripleS msnz neptune - Fly Up",
+      "type": "time_after",
+      "priority": "hard",
+      "params": {
+        "time": "19:45"
+      },
+      "raw_remark": "19:45後",
+      "reason": "明確指定時間為 19:45 後，屬於硬性約束。"
+    },
+    {
+      "constraint_id": "C022",
+      "song_id": "S23",
+      "song_name": "izna - Racecar",
+      "type": "time_after",
+      "priority": "hard",
+      "params": {
+        "time": "19:45"
+      },
+      "raw_remark": "19:45後",
+      "reason": "明確指定歌曲需在 19:45 之後演出，屬於硬性約束。"
+    },
+    {
+      "constraint_id": "C023",
+      "song_id": "S28",
+      "song_name": "TWS - Last Festival",
+      "type": "time_after",
+      "priority": "hard",
+      "params": {
+        "time": "19:45"
+      },
+      "raw_remark": "19:45後",
+      "reason": "明確指定歌曲需在 19:45 之後演出，屬於硬性約束。"
+    },
+    {
+      "constraint_id": "C024",
+      "song_id": "S05",
+      "song_name": "Brave Girls - Whistle",
+      "type": "section_preference",
+      "priority": "soft",
+      "params": {
+        "section": "first_half_last"
+      },
+      "raw_remark": "中場前一首，不行的話就19：40後",
+      "reason": "備註提到「中場前一首」，對應 first_half_last 約束，且為軟性偏好。"
+    },
+    {
+      "constraint_id": "C025",
+      "song_id": "S05",
+      "song_name": "Brave Girls - Whistle",
+      "type": "time_after",
+      "priority": "hard",
+      "params": {
+        "time": "19:40"
+      },
+      "raw_remark": "中場前一首，不行的話就19：40後",
+      "reason": "備註提到「不行的話就19:40後」，為硬性約束。"
+    },
+    {
+      "constraint_id": "C026",
+      "song_id": "S09",
+      "song_name": "PURPLE KISS - DOREMI",
+      "type": "time_after",
+      "priority": "hard",
+      "params": {
+        "time": "20:00"
+      },
+      "raw_remark": "8：00後",
+      "reason": "備註明確指出「8:00後」，根據規則需轉換為24小時制，8:00對應20:00，且無任何彈性或希望語氣，因此為硬性約束。"
+    },
+    {
+      "constraint_id": "C027",
+      "song_id": "S42",
+      "song_name": "Stray Kids - CASE 143",
+      "type": "time_after",
+      "priority": "hard",
+      "params": {
+        "time": "20:00"
+      },
+      "raw_remark": "8點後",
+      "reason": "根據備註「8點後」，轉換為24小時制為20:00，因此設定為time_after約束。"
+    },
+    {
+      "constraint_id": "C028",
+      "song_id": "S24",
+      "song_name": "RIIZE- Boom Boom Bass",
+      "type": "section_preference",
+      "priority": "soft",
+      "params": {
+        "section": "first_half_last"
+      },
+      "raw_remark": "希望上半場最後一首",
+      "reason": "備註中提到希望在上半場最後一首，屬於軟性偏好盡量滿足。"
+    },
+    {
+      "constraint_id": "C029",
+      "song_id": "S13",
+      "song_name": "TXT - I'll See You There Tomorrow",
+      "type": "time_window",
+      "priority": "hard",
+      "params": {
+        "start_time": "20:00",
+        "end_time": "21:00"
+      },
+      "raw_remark": "8:00-9:00",
+      "reason": "根據口語備註「8:00-9:00」，轉換為24小時制為「20:00-21:00」，並作為硬性約束。"
+    },
+    {
+      "constraint_id": "C030",
+      "song_id": "S15",
+      "song_name": "XLOV - Dirty Baby",
+      "type": "time_window",
+      "priority": "hard",
+      "params": {
+        "start_time": "20:00",
+        "end_time": "21:00"
+      },
+      "raw_remark": "8:00-9:00",
+      "reason": "根據口語備註，將 8:00-9:00 轉換為 20:00-21:00 的 24 小時制時間窗。"
+    },
+    {
+      "constraint_id": "C031",
+      "song_id": "S40",
+      "song_name": "BLACKPINK - Pink Venom",
+      "type": "time_window",
+      "priority": "hard",
+      "params": {
+        "start_time": "20:00",
+        "end_time": "21:00"
+      },
+      "raw_remark": "8:00-9:00之間",
+      "reason": "指定在 8:00 到 9:00 之間演出，根據換算規則轉為 20:00 到 21:00。"
+    },
+    {
+      "constraint_id": "C032",
+      "song_id": "S40",
+      "song_name": "BLACKPINK - Pink Venom",
+      "type": "relative_order",
+      "priority": "soft",
+      "params": {
+        "relation": "after",
+        "reference_song_ids": [
+          "S48"
+        ]
+      },
+      "raw_remark": "希望在ICY後面",
+      "reason": "希望在 ITZY - ICY（S48）之後演出，為軟性偏好。"
+    },
+    {
+      "constraint_id": "C033",
+      "song_id": "S03",
+      "song_name": "RIIZE - FAME",
+      "type": "time_after",
+      "priority": "hard",
+      "params": {
+        "time": "20:00"
+      },
+      "raw_remark": "需8:00後，團員希望跟他們前後歌距離6首以上",
+      "reason": "需8:00後，根據規則8:00轉換為20:00"
+    },
+    {
+      "constraint_id": "C034",
+      "song_id": "S03",
+      "song_name": "RIIZE - FAME",
+      "type": "member_min_gap_override",
+      "priority": "soft",
+      "params": {
+        "min_gap": 6
+      },
+      "raw_remark": "需8:00後，團員希望跟他們前後歌距離6首以上",
+      "reason": "團員希望跟他們前後歌距離6首以上"
+    },
+    {
+      "constraint_id": "C035",
+      "song_id": "S41",
+      "song_name": "KiiiKiii - 404(New Era)",
+      "type": "time_after",
+      "priority": "hard",
+      "params": {
+        "time": "20:00"
+      },
+      "raw_remark": "8:00後 組員有打工",
+      "reason": "因組員有打工，硬性約束此曲必須在 20:00 之後演出。"
+    },
+    {
+      "constraint_id": "C036",
+      "song_id": "S18",
+      "song_name": "ITZY - BORN TO BE",
+      "type": "time_after",
+      "priority": "hard",
+      "params": {
+        "time": "20:00"
+      },
+      "raw_remark": "20:00後",
+      "reason": "明確指定時間為 20:00 後，屬於硬性約束。"
+    },
+    {
+      "constraint_id": "C037",
+      "song_id": "S17",
+      "song_name": "SNSD - Genie",
+      "type": "time_after",
+      "priority": "hard",
+      "params": {
+        "time": "20:00"
+      },
+      "raw_remark": "要20:00後，若可以的話希望20:00～20:30",
+      "reason": "硬性約束：必須在 20:00 之後"
+    },
+    {
+      "constraint_id": "C038",
+      "song_id": "S17",
+      "song_name": "SNSD - Genie",
+      "type": "time_window",
+      "priority": "soft",
+      "params": {
+        "start_time": "20:00",
+        "end_time": "20:30"
+      },
+      "raw_remark": "要20:00後，若可以的話希望20:00～20:30",
+      "reason": "軟性偏好：盡量安排在 20:00 到 20:30 之間"
+    },
+    {
+      "constraint_id": "C039",
+      "song_id": "S52",
+      "song_name": "ATEEZ - Adrenaline",
+      "type": "time_after",
+      "priority": "hard",
+      "params": {
+        "time": "20:00"
+      },
+      "raw_remark": "20:00後",
+      "reason": "明確指定曲目需在 20:00 之後演出，屬於硬性約束。"
+    },
+    {
+      "constraint_id": "C040",
+      "song_id": "S49",
+      "song_name": "IVE - BLACKHOLE",
+      "type": "time_after",
+      "priority": "hard",
+      "params": {
+        "time": "20:30"
+      },
+      "raw_remark": "需要8.30 後 組員有上班",
+      "reason": "因組員有上班，硬性要求歌曲必須在 8:30（即 20:30）之後演出。"
+    },
+    {
+      "constraint_id": "C041",
+      "song_id": "S27",
+      "song_name": "GIRLSET- Little Miss",
+      "type": "time_after",
+      "priority": "hard",
+      "params": {
+        "time": "20:30"
+      },
+      "raw_remark": "8.30之後，組員有實驗課",
+      "reason": "組員有實驗課，因此必須在 8:30（20:30）之後安排"
+    },
+    {
+      "constraint_id": "C042",
+      "song_id": "S27",
+      "song_name": "GIRLSET- Little Miss",
+      "type": "relative_order",
+      "priority": "soft",
+      "params": {
+        "relation": "after",
+        "reference_song_ids": [
+          "S32",
+          "S36"
+        ]
+      },
+      "raw_remark": "希望在expectation跟up&down後面！",
+      "reason": "希望在《Expectation》(S32) 和《Up&Down》(S36) 之後安排"
+    },
+    {
+      "constraint_id": "C043",
+      "song_id": "S39",
+      "song_name": "miss A - Bad Girl, Good Girl",
+      "type": "time_window",
+      "priority": "hard",
+      "params": {
+        "start_time": "20:30",
+        "end_time": "21:15"
+      },
+      "raw_remark": "8:30-9:15之間",
+      "reason": "根據口語備註，將 8:30-9:15 轉換為 24 小時制為 20:30-21:15，並作為硬性約束。"
+    },
+    {
+      "constraint_id": "C044",
+      "song_id": "S45",
+      "song_name": "YENA - Catch Catch",
+      "type": "time_after",
+      "priority": "hard",
+      "params": {
+        "time": "20:30"
+      },
+      "raw_remark": "20:30後，組員要上班",
+      "reason": "因組員需上班，此曲必須安排在 20:30 之後演出。"
+    },
+    {
+      "constraint_id": "C045",
+      "song_id": "S31",
+      "song_name": "ENHYPEN - Still Monster",
+      "type": "time_after",
+      "priority": "hard",
+      "params": {
+        "time": "20:30"
+      },
+      "raw_remark": "8:30後",
+      "reason": "根據備註「8:30後」，轉換為24小時制為20:30，因此設定為time_after約束。"
+    },
+    {
+      "constraint_id": "C046",
+      "song_id": "S36",
+      "song_name": "EXID - Up&Down",
+      "type": "time_after",
+      "priority": "hard",
+      "params": {
+        "time": "20:30"
+      },
+      "raw_remark": "20:30後",
+      "reason": "明確指定時間為20:30後，屬於硬性約束。"
+    },
+    {
+      "constraint_id": "C047",
+      "song_id": "S53",
+      "song_name": "fromis_9 - Glass Shoes",
+      "type": "time_window",
+      "priority": "soft",
+      "params": {
+        "start_time": "20:40",
+        "end_time": "21:20"
+      },
+      "raw_remark": "大約在8:40～9:20",
+      "reason": "備註提到「大約在8:40～9:20」，屬於軟性偏好盡量滿足的時間窗口。"
+    }
+  ],
+  "detailed_logs": [
+    {
+      "index": 1,
+      "song_id": "S30",
+      "song_name": "IS:SUE - Super Luna",
+      "raw_remark": "皆可",
+      "ok": true,
+      "fast_path": true,
+      "attempts": 0,
+      "elapsed_seconds": 0.0,
+      "result": {
+        "constraints": [],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 2,
+      "song_id": "S32",
+      "song_name": "Girl's Day - Expectation",
+      "raw_remark": "希望在adrenaline和loco之前",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 5.75,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C001",
+            "song_id": "S32",
+            "song_name": "Girl's Day - Expectation",
+            "type": "relative_order",
+            "priority": "soft",
+            "params": {
+              "relation": "before",
+              "reference_song_ids": [
+                "S52",
+                "S07"
+              ]
+            },
+            "raw_remark": "希望在adrenaline和loco之前",
+            "reason": "根據備註，希望在 'adrenaline'（S52）和 'loco'（S07）之前演出。"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 3,
+      "song_id": "S50",
+      "song_name": "STAYC - Bubble",
+      "raw_remark": "都行",
+      "ok": true,
+      "fast_path": true,
+      "attempts": 0,
+      "elapsed_seconds": 0.0,
+      "result": {
+        "constraints": [],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 4,
+      "song_id": "S20",
+      "song_name": "BTS - DNA",
+      "raw_remark": "希望在Magnetic 後面",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 4.896,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C002",
+            "song_id": "S20",
+            "song_name": "BTS - DNA",
+            "type": "relative_order",
+            "priority": "soft",
+            "params": {
+              "relation": "after",
+              "reference_song_ids": [
+                "S38"
+              ]
+            },
+            "raw_remark": "希望在Magnetic 後面",
+            "reason": "希望在 'Magnetic' 之後演出，屬於軟性偏好"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 5,
+      "song_id": "S10",
+      "song_name": "TWS - Nice to see you again",
+      "raw_remark": "都行",
+      "ok": true,
+      "fast_path": true,
+      "attempts": 0,
+      "elapsed_seconds": 0.0,
+      "result": {
+        "constraints": [],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 6,
+      "song_id": "S46",
+      "song_name": "Red Velvet - Feel My Rhythm",
+      "raw_remark": "都可以",
+      "ok": true,
+      "fast_path": true,
+      "attempts": 0,
+      "elapsed_seconds": 0.0,
+      "result": {
+        "constraints": [],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 7,
+      "song_id": "S21",
+      "song_name": "KISS OF LIFE - Midas Touch",
+      "raw_remark": "皆可",
+      "ok": true,
+      "fast_path": true,
+      "attempts": 0,
+      "elapsed_seconds": 0.0,
+      "result": {
+        "constraints": [],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 8,
+      "song_id": "S44",
+      "song_name": "KISS OF LIFE-Who is she",
+      "raw_remark": "皆可",
+      "ok": true,
+      "fast_path": true,
+      "attempts": 0,
+      "elapsed_seconds": 0.0,
+      "result": {
+        "constraints": [],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 9,
+      "song_id": "S48",
+      "song_name": "ITZY - ICY",
+      "raw_remark": "都可",
+      "ok": true,
+      "fast_path": true,
+      "attempts": 0,
+      "elapsed_seconds": 0.0,
+      "result": {
+        "constraints": [],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 10,
+      "song_id": "S07",
+      "song_name": "ITZY - LOCO",
+      "raw_remark": "希望在2.0和Fame前面",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 6.046,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C003",
+            "song_id": "S07",
+            "song_name": "ITZY - LOCO",
+            "type": "relative_order",
+            "priority": "soft",
+            "params": {
+              "relation": "before",
+              "reference_song_ids": [
+                "S12",
+                "S03"
+              ]
+            },
+            "raw_remark": "希望在2.0和Fame前面",
+            "reason": "根據備註，希望在「2.0」和「Fame」之前演出，因此使用 relative_order 約束，並標記為 soft 類型。"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 11,
+      "song_id": "S29",
+      "song_name": "XLOV - Biii:-P",
+      "raw_remark": "希望能上半場偏後面",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 5.003,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C004",
+            "song_id": "S29",
+            "song_name": "XLOV - Biii:-P",
+            "type": "section_preference",
+            "priority": "soft",
+            "params": {
+              "section": "first_half_late"
+            },
+            "raw_remark": "希望能上半場偏後面",
+            "reason": "備註提到希望在上半場偏後面，屬於軟性偏好盡量滿足。"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 12,
+      "song_id": "S37",
+      "song_name": "Hearts2Hearts - RUDE!",
+      "raw_remark": "希望下半場 可以下半場前面",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 5.054,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C005",
+            "song_id": "S37",
+            "song_name": "Hearts2Hearts - RUDE!",
+            "type": "section_preference",
+            "priority": "soft",
+            "params": {
+              "section": "second_half_early"
+            },
+            "raw_remark": "希望下半場 可以下半場前面",
+            "reason": "備註提到希望在下半場前面，符合 'second_half_early' 的條件。"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 13,
+      "song_id": "S54",
+      "song_name": "JIHYO - Killin' Me Good",
+      "raw_remark": "19:00後",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 5.174,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C006",
+            "song_id": "S54",
+            "song_name": "JIHYO - Killin' Me Good",
+            "type": "time_after",
+            "priority": "hard",
+            "params": {
+              "time": "19:00"
+            },
+            "raw_remark": "19:00後",
+            "reason": "明確指定曲目需在 19:00 之後演出，屬於硬性約束。"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 14,
+      "song_id": "S22",
+      "song_name": "LE SSERAFIM - Smart",
+      "raw_remark": "7:15後",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 5.517,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C007",
+            "song_id": "S22",
+            "song_name": "LE SSERAFIM - Smart",
+            "type": "time_after",
+            "priority": "hard",
+            "params": {
+              "time": "19:15"
+            },
+            "raw_remark": "7:15後",
+            "reason": "根據口語備註「7:15後」，轉換為24小時制為19:15，因此設定為硬性約束。"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 15,
+      "song_id": "S06",
+      "song_name": "TWICE - Feel Special",
+      "raw_remark": "19:30後",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 4.858,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C008",
+            "song_id": "S06",
+            "song_name": "TWICE - Feel Special",
+            "type": "time_after",
+            "priority": "hard",
+            "params": {
+              "time": "19:30"
+            },
+            "raw_remark": "19:30後",
+            "reason": "明確指定時間為19:30後，屬於硬性約束。"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 16,
+      "song_id": "S34",
+      "song_name": "Hearts2Hearts - Pretty Please",
+      "raw_remark": "19:30後",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 5.12,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C009",
+            "song_id": "S34",
+            "song_name": "Hearts2Hearts - Pretty Please",
+            "type": "time_after",
+            "priority": "hard",
+            "params": {
+              "time": "19:30"
+            },
+            "raw_remark": "19:30後",
+            "reason": "明確指定歌曲需在 19:30 之後演出，屬於硬性約束。"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 17,
+      "song_id": "S25",
+      "song_name": "Kickflip - Twenty",
+      "raw_remark": "19:30後",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 4.822,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C010",
+            "song_id": "S25",
+            "song_name": "Kickflip - Twenty",
+            "type": "time_after",
+            "priority": "hard",
+            "params": {
+              "time": "19:30"
+            },
+            "raw_remark": "19:30後",
+            "reason": "明確指定時間為19:30後，屬於硬性約束。"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 18,
+      "song_id": "S02",
+      "song_name": "GIRLSET - Tweak",
+      "raw_remark": "7:30後",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 5.538,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C011",
+            "song_id": "S02",
+            "song_name": "GIRLSET - Tweak",
+            "type": "time_after",
+            "priority": "hard",
+            "params": {
+              "time": "19:30"
+            },
+            "raw_remark": "7:30後",
+            "reason": "根據口語備註「7:30後」，轉換為24小時制為19:30，因此設定為硬性約束。"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 19,
+      "song_id": "S12",
+      "song_name": "BTS - 2.0",
+      "raw_remark": "七點半後到中場前",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 8.556,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C012",
+            "song_id": "S12",
+            "song_name": "BTS - 2.0",
+            "type": "time_after",
+            "priority": "hard",
+            "params": {
+              "time": "19:30"
+            },
+            "raw_remark": "七點半後到中場前",
+            "reason": "七點半後對應 19:30，需作為硬性約束"
+          },
+          {
+            "constraint_id": "C013",
+            "song_id": "S12",
+            "song_name": "BTS - 2.0",
+            "type": "section_preference",
+            "priority": "hard",
+            "params": {
+              "section": "before_intermission"
+            },
+            "raw_remark": "七點半後到中場前",
+            "reason": "中場前為硬性約束，需拆出 section_preference"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 20,
+      "song_id": "S51",
+      "song_name": "BOYNEXTDOOR - Pretty U（Original: SEVENTEEN）",
+      "raw_remark": "19:30後",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 5.364,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C014",
+            "song_id": "S51",
+            "song_name": "BOYNEXTDOOR - Pretty U（Original: SEVENTEEN）",
+            "type": "time_after",
+            "priority": "hard",
+            "params": {
+              "time": "19:30"
+            },
+            "raw_remark": "19:30後",
+            "reason": "明確指定時間為 19:30 後，屬於硬性約束。"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 21,
+      "song_id": "S11",
+      "song_name": "ITZY - THAT'S A NO NO",
+      "raw_remark": "19:30以後",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 4.98,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C015",
+            "song_id": "S11",
+            "song_name": "ITZY - THAT'S A NO NO",
+            "type": "time_after",
+            "priority": "hard",
+            "params": {
+              "time": "19:30"
+            },
+            "raw_remark": "19:30以後",
+            "reason": "明確指定時間為19:30以後，屬於硬性約束。"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 22,
+      "song_id": "S14",
+      "song_name": "ARTMS - BURN",
+      "raw_remark": "7:30後 組員有打工",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 5.307,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C016",
+            "song_id": "S14",
+            "song_name": "ARTMS - BURN",
+            "type": "time_after",
+            "priority": "hard",
+            "params": {
+              "time": "19:30"
+            },
+            "raw_remark": "7:30後 組員有打工",
+            "reason": "因組員有打工，必須在 7:30（即 19:30）之後安排演出"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 23,
+      "song_id": "S38",
+      "song_name": "ILLIT - Magnetic",
+      "raw_remark": "19:30後",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 4.847,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C017",
+            "song_id": "S38",
+            "song_name": "ILLIT - Magnetic",
+            "type": "time_after",
+            "priority": "hard",
+            "params": {
+              "time": "19:30"
+            },
+            "raw_remark": "19:30後",
+            "reason": "明確指定時間為19:30後，屬於硬性約束。"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 24,
+      "song_id": "S47",
+      "song_name": "TXT - MOA Diary",
+      "raw_remark": "19:30後",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 5.025,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C018",
+            "song_id": "S47",
+            "song_name": "TXT - MOA Diary",
+            "type": "time_after",
+            "priority": "hard",
+            "params": {
+              "time": "19:30"
+            },
+            "raw_remark": "19:30後",
+            "reason": "明確指定歌曲需在 19:30 之後演出，屬於硬性約束。"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 25,
+      "song_id": "S01",
+      "song_name": "(G)I-DLE - 싫다고 말해 Put It Straight (Nightmare Ver.)",
+      "raw_remark": "希望能在DOREMI, Feel Special, Whistle, Catch Catch, BURN 後，以及組員實驗課需要19:40後",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 10.776,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C019",
+            "song_id": "S01",
+            "song_name": "(G)I-DLE - 싫다고 말해 Put It Straight (Nightmare Ver.)",
+            "type": "relative_order",
+            "priority": "soft",
+            "params": {
+              "relation": "after",
+              "reference_song_ids": [
+                "S09",
+                "S06",
+                "S05",
+                "S45",
+                "S14"
+              ]
+            },
+            "raw_remark": "希望能在DOREMI, Feel Special, Whistle, Catch Catch, BURN 後",
+            "reason": "希望在指定歌曲之後演出"
+          },
+          {
+            "constraint_id": "C020",
+            "song_id": "S01",
+            "song_name": "(G)I-DLE - 싫다고 말해 Put It Straight (Nightmare Ver.)",
+            "type": "time_after",
+            "priority": "hard",
+            "params": {
+              "time": "19:40"
+            },
+            "raw_remark": "組員實驗課需要19:40後",
+            "reason": "因組員實驗課需要，必須在19:40之後演出"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 26,
+      "song_id": "S04",
+      "song_name": "tripleS msnz neptune - Fly Up",
+      "raw_remark": "19:45後",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 5.187,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C021",
+            "song_id": "S04",
+            "song_name": "tripleS msnz neptune - Fly Up",
+            "type": "time_after",
+            "priority": "hard",
+            "params": {
+              "time": "19:45"
+            },
+            "raw_remark": "19:45後",
+            "reason": "明確指定時間為 19:45 後，屬於硬性約束。"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 27,
+      "song_id": "S23",
+      "song_name": "izna - Racecar",
+      "raw_remark": "19:45後",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 5.019,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C022",
+            "song_id": "S23",
+            "song_name": "izna - Racecar",
+            "type": "time_after",
+            "priority": "hard",
+            "params": {
+              "time": "19:45"
+            },
+            "raw_remark": "19:45後",
+            "reason": "明確指定歌曲需在 19:45 之後演出，屬於硬性約束。"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 28,
+      "song_id": "S28",
+      "song_name": "TWS - Last Festival",
+      "raw_remark": "19:45後",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 5.025,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C023",
+            "song_id": "S28",
+            "song_name": "TWS - Last Festival",
+            "type": "time_after",
+            "priority": "hard",
+            "params": {
+              "time": "19:45"
+            },
+            "raw_remark": "19:45後",
+            "reason": "明確指定歌曲需在 19:45 之後演出，屬於硬性約束。"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 29,
+      "song_id": "S05",
+      "song_name": "Brave Girls - Whistle",
+      "raw_remark": "中場前一首，不行的話就19：40後",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 10.103,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C024",
+            "song_id": "S05",
+            "song_name": "Brave Girls - Whistle",
+            "type": "section_preference",
+            "priority": "soft",
+            "params": {
+              "section": "before_intermission"
+            },
+            "raw_remark": "中場前一首，不行的話就19：40後",
+            "reason": "備註提到「中場前一首」，符合 'before_intermission' 的 section_preference 約束，且為軟性偏好。"
+          },
+          {
+            "constraint_id": "C025",
+            "song_id": "S05",
+            "song_name": "Brave Girls - Whistle",
+            "type": "time_after",
+            "priority": "hard",
+            "params": {
+              "time": "19:40"
+            },
+            "raw_remark": "中場前一首，不行的話就19：40後",
+            "reason": "備註提到「不行的話就19:40後」，為硬性約束，需在 19:40 之後安排。"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 30,
+      "song_id": "S09",
+      "song_name": "PURPLE KISS - DOREMI",
+      "raw_remark": "8：00後",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 6.29,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C026",
+            "song_id": "S09",
+            "song_name": "PURPLE KISS - DOREMI",
+            "type": "time_after",
+            "priority": "hard",
+            "params": {
+              "time": "20:00"
+            },
+            "raw_remark": "8：00後",
+            "reason": "備註明確指出「8:00後」，根據規則需轉換為24小時制，8:00對應20:00，且無任何彈性或希望語氣，因此為硬性約束。"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 31,
+      "song_id": "S42",
+      "song_name": "Stray Kids - CASE 143",
+      "raw_remark": "8點後",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 5.412,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C027",
+            "song_id": "S42",
+            "song_name": "Stray Kids - CASE 143",
+            "type": "time_after",
+            "priority": "hard",
+            "params": {
+              "time": "20:00"
+            },
+            "raw_remark": "8點後",
+            "reason": "根據備註「8點後」，轉換為24小時制為20:00，因此設定為time_after約束。"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 32,
+      "song_id": "S24",
+      "song_name": "RIIZE- Boom Boom Bass",
+      "raw_remark": "希望上半場最後一首",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 4.937,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C028",
+            "song_id": "S24",
+            "song_name": "RIIZE- Boom Boom Bass",
+            "type": "section_preference",
+            "priority": "soft",
+            "params": {
+              "section": "first_half_last"
+            },
+            "raw_remark": "希望上半場最後一首",
+            "reason": "備註中提到希望在上半場最後一首，屬於軟性偏好盡量滿足。"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 33,
+      "song_id": "S13",
+      "song_name": "TXT - I'll See You There Tomorrow",
+      "raw_remark": "8:00-9:00",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 6.635,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C029",
+            "song_id": "S13",
+            "song_name": "TXT - I'll See You There Tomorrow",
+            "type": "time_window",
+            "priority": "hard",
+            "params": {
+              "start_time": "20:00",
+              "end_time": "21:00"
+            },
+            "raw_remark": "8:00-9:00",
+            "reason": "根據口語備註「8:00-9:00」，轉換為24小時制為「20:00-21:00」，並作為硬性約束。"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 34,
+      "song_id": "S15",
+      "song_name": "XLOV - Dirty Baby",
+      "raw_remark": "8:00-9:00",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 6.534,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C030",
+            "song_id": "S15",
+            "song_name": "XLOV - Dirty Baby",
+            "type": "time_window",
+            "priority": "hard",
+            "params": {
+              "start_time": "20:00",
+              "end_time": "21:00"
+            },
+            "raw_remark": "8:00-9:00",
+            "reason": "根據口語備註，將 8:00-9:00 轉換為 20:00-21:00 的 24 小時制時間窗。"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 35,
+      "song_id": "S40",
+      "song_name": "BLACKPINK - Pink Venom",
+      "raw_remark": "8:00-9:00之間, 希望在ICY後面",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 10.272,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C031",
+            "song_id": "S40",
+            "song_name": "BLACKPINK - Pink Venom",
+            "type": "time_window",
+            "priority": "hard",
+            "params": {
+              "start_time": "20:00",
+              "end_time": "21:00"
+            },
+            "raw_remark": "8:00-9:00之間",
+            "reason": "指定在 8:00 到 9:00 之間演出，根據換算規則轉為 20:00 到 21:00。"
+          },
+          {
+            "constraint_id": "C032",
+            "song_id": "S40",
+            "song_name": "BLACKPINK - Pink Venom",
+            "type": "relative_order",
+            "priority": "soft",
+            "params": {
+              "relation": "after",
+              "reference_song_ids": [
+                "S48"
+              ]
+            },
+            "raw_remark": "希望在ICY後面",
+            "reason": "希望在 ITZY - ICY（S48）之後演出，為軟性偏好。"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 36,
+      "song_id": "S03",
+      "song_name": "RIIZE - FAME",
+      "raw_remark": "需8:00後，團員希望跟他們前後歌距離6首以上",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 9.344,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C033",
+            "song_id": "S03",
+            "song_name": "RIIZE - FAME",
+            "type": "time_after",
+            "priority": "hard",
+            "params": {
+              "time": "20:00"
+            },
+            "raw_remark": "需8:00後，團員希望跟他們前後歌距離6首以上",
+            "reason": "需8:00後，根據規則8:00轉換為20:00"
+          },
+          {
+            "constraint_id": "C034",
+            "song_id": "S03",
+            "song_name": "RIIZE - FAME",
+            "type": "member_min_gap_override",
+            "priority": "soft",
+            "params": {
+              "min_gap": 6
+            },
+            "raw_remark": "需8:00後，團員希望跟他們前後歌距離6首以上",
+            "reason": "團員希望跟他們前後歌距離6首以上"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 37,
+      "song_id": "S41",
+      "song_name": "KiiiKiii - 404(New Era)",
+      "raw_remark": "8:00後 組員有打工",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 5.53,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C035",
+            "song_id": "S41",
+            "song_name": "KiiiKiii - 404(New Era)",
+            "type": "time_after",
+            "priority": "hard",
+            "params": {
+              "time": "20:00"
+            },
+            "raw_remark": "8:00後 組員有打工",
+            "reason": "因組員有打工，硬性約束此曲必須在 20:00 之後演出。"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 38,
+      "song_id": "S18",
+      "song_name": "ITZY - BORN TO BE",
+      "raw_remark": "20:00後",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 5.034,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C036",
+            "song_id": "S18",
+            "song_name": "ITZY - BORN TO BE",
+            "type": "time_after",
+            "priority": "hard",
+            "params": {
+              "time": "20:00"
+            },
+            "raw_remark": "20:00後",
+            "reason": "明確指定時間為 20:00 後，屬於硬性約束。"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 39,
+      "song_id": "S17",
+      "song_name": "SNSD - Genie",
+      "raw_remark": "要20:00後，若可以的話希望20:00～20:30",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 10.47,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C037",
+            "song_id": "S17",
+            "song_name": "SNSD - Genie",
+            "type": "time_after",
+            "priority": "hard",
+            "params": {
+              "time": "20:00"
+            },
+            "raw_remark": "要20:00後，若可以的話希望20:00～20:30",
+            "reason": "硬性約束：必須在 20:00 之後"
+          },
+          {
+            "constraint_id": "C038",
+            "song_id": "S17",
+            "song_name": "SNSD - Genie",
+            "type": "time_window",
+            "priority": "soft",
+            "params": {
+              "start_time": "20:00",
+              "end_time": "20:30"
+            },
+            "raw_remark": "要20:00後，若可以的話希望20:00～20:30",
+            "reason": "軟性偏好：盡量安排在 20:00 到 20:30 之間"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 40,
+      "song_id": "S52",
+      "song_name": "ATEEZ - Adrenaline",
+      "raw_remark": "20:00後",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 5.113,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C039",
+            "song_id": "S52",
+            "song_name": "ATEEZ - Adrenaline",
+            "type": "time_after",
+            "priority": "hard",
+            "params": {
+              "time": "20:00"
+            },
+            "raw_remark": "20:00後",
+            "reason": "明確指定曲目需在 20:00 之後演出，屬於硬性約束。"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 41,
+      "song_id": "S49",
+      "song_name": "IVE - BLACKHOLE",
+      "raw_remark": "需要8.30 後 組員有上班",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 5.542,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C040",
+            "song_id": "S49",
+            "song_name": "IVE - BLACKHOLE",
+            "type": "time_after",
+            "priority": "hard",
+            "params": {
+              "time": "20:30"
+            },
+            "raw_remark": "需要8.30 後 組員有上班",
+            "reason": "因組員有上班，硬性要求歌曲必須在 8:30（即 20:30）之後演出。"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 42,
+      "song_id": "S27",
+      "song_name": "GIRLSET- Little Miss",
+      "raw_remark": "8.30之後，組員有實驗課, 希望在expectation跟up&down後面！",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 10.026,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C041",
+            "song_id": "S27",
+            "song_name": "GIRLSET- Little Miss",
+            "type": "time_after",
+            "priority": "hard",
+            "params": {
+              "time": "20:30"
+            },
+            "raw_remark": "8.30之後，組員有實驗課",
+            "reason": "組員有實驗課，因此必須在 8:30（20:30）之後安排"
+          },
+          {
+            "constraint_id": "C042",
+            "song_id": "S27",
+            "song_name": "GIRLSET- Little Miss",
+            "type": "relative_order",
+            "priority": "soft",
+            "params": {
+              "relation": "after",
+              "reference_song_ids": [
+                "S32",
+                "S36"
+              ]
+            },
+            "raw_remark": "希望在expectation跟up&down後面！",
+            "reason": "希望在《Expectation》(S32) 和《Up&Down》(S36) 之後安排"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 43,
+      "song_id": "S39",
+      "song_name": "miss A - Bad Girl, Good Girl",
+      "raw_remark": "8:30-9:15之間",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 6.79,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C043",
+            "song_id": "S39",
+            "song_name": "miss A - Bad Girl, Good Girl",
+            "type": "time_window",
+            "priority": "hard",
+            "params": {
+              "start_time": "20:30",
+              "end_time": "21:15"
+            },
+            "raw_remark": "8:30-9:15之間",
+            "reason": "根據口語備註，將 8:30-9:15 轉換為 24 小時制為 20:30-21:15，並作為硬性約束。"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 44,
+      "song_id": "S45",
+      "song_name": "YENA - Catch Catch",
+      "raw_remark": "20:30後，組員要上班",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 5.19,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C044",
+            "song_id": "S45",
+            "song_name": "YENA - Catch Catch",
+            "type": "time_after",
+            "priority": "hard",
+            "params": {
+              "time": "20:30"
+            },
+            "raw_remark": "20:30後，組員要上班",
+            "reason": "因組員需上班，此曲必須安排在 20:30 之後演出。"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 45,
+      "song_id": "S31",
+      "song_name": "ENHYPEN - Still Monster",
+      "raw_remark": "8:30後",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 5.481,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C045",
+            "song_id": "S31",
+            "song_name": "ENHYPEN - Still Monster",
+            "type": "time_after",
+            "priority": "hard",
+            "params": {
+              "time": "20:30"
+            },
+            "raw_remark": "8:30後",
+            "reason": "根據備註「8:30後」，轉換為24小時制為20:30，因此設定為time_after約束。"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 46,
+      "song_id": "S36",
+      "song_name": "EXID - Up&Down",
+      "raw_remark": "20:30後",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 4.921,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C046",
+            "song_id": "S36",
+            "song_name": "EXID - Up&Down",
+            "type": "time_after",
+            "priority": "hard",
+            "params": {
+              "time": "20:30"
+            },
+            "raw_remark": "20:30後",
+            "reason": "明確指定時間為20:30後，屬於硬性約束。"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    },
+    {
+      "index": 47,
+      "song_id": "S53",
+      "song_name": "fromis_9 - Glass Shoes",
+      "raw_remark": "大約在8:40～9:20",
+      "ok": true,
+      "fast_path": false,
+      "attempts": 1,
+      "elapsed_seconds": 6.087,
+      "result": {
+        "constraints": [
+          {
+            "constraint_id": "C047",
+            "song_id": "S53",
+            "song_name": "fromis_9 - Glass Shoes",
+            "type": "time_window",
+            "priority": "soft",
+            "params": {
+              "start_time": "20:40",
+              "end_time": "21:20"
+            },
+            "raw_remark": "大約在8:40～9:20",
+            "reason": "備註提到「大約在8:40～9:20」，屬於軟性偏好盡量滿足的時間窗口。"
+          }
+        ],
+        "warnings": [],
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "errors": []
+    }
+  ]
+}

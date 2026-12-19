@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local environments & installed dependency caches
+.venv/
+venv/
+.conda/
+.ui_packages/
+.web-deps/
+
+# Runtime state, exports & generated certificates
+.gradio/
+.runtime/
+data/workspace.json
+data/exports/
+
+# Secrets & local config
+.env
+.env.*
+*.pem
+*.key
+
+# OS & archives
+.DS_Store
+Thumbs.db
+*.zip

@@ -1,0 +1,799 @@
+[
+  {
+    "song_id": "S01",
+    "song_name": "(G)I-DLE - 싫다고 말해 Put It Straight (Nightmare Ver.)",
+    "members": [
+      "M071",
+      "M147",
+      "M099",
+      "M049",
+      "M034",
+      "M065"
+    ],
+    "leader": "M065",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S02",
+    "song_name": "GIRLSET - Tweak",
+    "members": [
+      "M125",
+      "M150",
+      "M057",
+      "M019"
+    ],
+    "leader": "M019",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S03",
+    "song_name": "RIIZE - FAME",
+    "members": [
+      "M085",
+      "M095",
+      "M102",
+      "M136",
+      "M149",
+      "M109"
+    ],
+    "leader": "M109",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S04",
+    "song_name": "tripleS msnz neptune - Fly Up",
+    "members": [
+      "M029",
+      "M140",
+      "M119",
+      "M098",
+      "M127",
+      "M036"
+    ],
+    "leader": "M036",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S05",
+    "song_name": "Brave Girls - Whistle",
+    "members": [
+      "M065",
+      "M147",
+      "M099",
+      "M145",
+      "M071"
+    ],
+    "leader": "M071",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S06",
+    "song_name": "TWICE - Feel Special",
+    "members": [
+      "M080",
+      "M033",
+      "M077",
+      "M152",
+      "M018",
+      "M057",
+      "M007",
+      "M034",
+      "M142"
+    ],
+    "leader": "M142",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S07",
+    "song_name": "ITZY - LOCO",
+    "members": [
+      "M038",
+      "M104",
+      "M136",
+      "M044",
+      "M066"
+    ],
+    "leader": "M066",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S08",
+    "song_name": "IVE - LOVE DIVE",
+    "members": [
+      "M146",
+      "M075",
+      "M138",
+      "M088",
+      "M064",
+      "M067"
+    ],
+    "leader": "M067",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S09",
+    "song_name": "PURPLE KISS - DOREMI",
+    "members": [
+      "M115",
+      "M111",
+      "M071",
+      "M127",
+      "M148",
+      "M029"
+    ],
+    "leader": "M029",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S10",
+    "song_name": "TWS - Nice to see you again",
+    "members": [
+      "M010",
+      "M154",
+      "M057",
+      "M037",
+      "M008",
+      "M081"
+    ],
+    "leader": "M081",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S11",
+    "song_name": "ITZY - THAT'S A NO NO",
+    "members": [
+      "M132",
+      "M142",
+      "M068",
+      "M150",
+      "M131"
+    ],
+    "leader": "M131",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S12",
+    "song_name": "BTS - 2.0",
+    "members": [
+      "M045",
+      "M093",
+      "M056",
+      "M087",
+      "M080",
+      "M078",
+      "M038"
+    ],
+    "leader": "M038",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S13",
+    "song_name": "TXT - I'll See You There Tomorrow",
+    "members": [
+      "M024",
+      "M082",
+      "M125",
+      "M014",
+      "M028"
+    ],
+    "leader": "M028",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S14",
+    "song_name": "ARTMS - BURN",
+    "members": [
+      "M127",
+      "M062",
+      "M059",
+      "M018",
+      "M147"
+    ],
+    "leader": "M147",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S15",
+    "song_name": "XLOV - Dirty Baby",
+    "members": [
+      "M129",
+      "M121",
+      "M122",
+      "M013"
+    ],
+    "leader": "M013",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S16",
+    "song_name": "BTS - Boy With Luv",
+    "members": [
+      "M091",
+      "M002",
+      "M027",
+      "M097",
+      "M005",
+      "M009",
+      "M144"
+    ],
+    "leader": "M144",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S17",
+    "song_name": "SNSD - Genie",
+    "members": [
+      "M044",
+      "M053",
+      "M033",
+      "M063",
+      "M140",
+      "M045",
+      "M131",
+      "M154",
+      "M095"
+    ],
+    "leader": "M095",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S18",
+    "song_name": "ITZY - BORN TO BE",
+    "members": [
+      "M074",
+      "M126",
+      "M150",
+      "M076"
+    ],
+    "leader": "M076",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S19",
+    "song_name": "TWS - Overdrive",
+    "members": [
+      "M143",
+      "M046",
+      "M101",
+      "M151",
+      "M098",
+      "M001"
+    ],
+    "leader": "M001",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S20",
+    "song_name": "BTS - DNA",
+    "members": [
+      "M144",
+      "M048",
+      "M028",
+      "M103",
+      "M069",
+      "M068",
+      "M091"
+    ],
+    "leader": "M091",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S21",
+    "song_name": "KISS OF LIFE - Midas Touch",
+    "members": [
+      "M106",
+      "M083",
+      "M039",
+      "M011"
+    ],
+    "leader": "M011",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S22",
+    "song_name": "LE SSERAFIM - Smart",
+    "members": [
+      "M067",
+      "M124",
+      "M043",
+      "M030",
+      "M146"
+    ],
+    "leader": "M146",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S23",
+    "song_name": "izna - Racecar",
+    "members": [
+      "M154",
+      "M098",
+      "M025",
+      "M148",
+      "M111",
+      "M074"
+    ],
+    "leader": "M074",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S24",
+    "song_name": "RIIZE- Boom Boom Bass",
+    "members": [
+      "M001",
+      "M014",
+      "M119",
+      "M141",
+      "M101",
+      "M156"
+    ],
+    "leader": "M156",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S25",
+    "song_name": "Kickflip - Twenty",
+    "members": [
+      "M157",
+      "M084",
+      "M040",
+      "M008",
+      "M051",
+      "M087"
+    ],
+    "leader": "M087",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S26",
+    "song_name": "NMIXX - DASH",
+    "members": [
+      "M090",
+      "M108",
+      "M054",
+      "M039",
+      "M092",
+      "M031"
+    ],
+    "leader": "M031",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S27",
+    "song_name": "GIRLSET- Little Miss",
+    "members": [
+      "M050",
+      "M018",
+      "M035",
+      "M061"
+    ],
+    "leader": "M061",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S28",
+    "song_name": "TWS - Last Festival",
+    "members": [
+      "M010",
+      "M015",
+      "M074",
+      "M102",
+      "M056",
+      "M081"
+    ],
+    "leader": "M081",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S29",
+    "song_name": "XLOV - Biii:-P",
+    "members": [
+      "M101",
+      "M047",
+      "M137",
+      "M066"
+    ],
+    "leader": "M066",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S30",
+    "song_name": "IS:SUE - Super Luna",
+    "members": [
+      "M050",
+      "M111",
+      "M117"
+    ],
+    "leader": "M117",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S31",
+    "song_name": "ENHYPEN - Still Monster",
+    "members": [
+      "M013",
+      "M001",
+      "M156",
+      "M126",
+      "M116",
+      "M110",
+      "M129"
+    ],
+    "leader": "M129",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S32",
+    "song_name": "Girl's Day - Expectation",
+    "members": [
+      "M032",
+      "M104",
+      "M061",
+      "M096"
+    ],
+    "leader": "M096",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S33",
+    "song_name": "EXO - History",
+    "members": [
+      "M079",
+      "M080",
+      "M095",
+      "M063",
+      "M053",
+      "M109"
+    ],
+    "leader": "M109",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S34",
+    "song_name": "Hearts2Hearts - Pretty Please",
+    "members": [
+      "M146",
+      "M124",
+      "M113",
+      "M118",
+      "M112",
+      "M105",
+      "M134",
+      "M067"
+    ],
+    "leader": "M067",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S35",
+    "song_name": "XG - New Dance",
+    "members": [
+      "M051",
+      "M128",
+      "M100",
+      "M133",
+      "M050",
+      "M046",
+      "M089"
+    ],
+    "leader": "M089",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S36",
+    "song_name": "EXID - Up&Down",
+    "members": [
+      "M061",
+      "M070",
+      "M117",
+      "M115",
+      "M116"
+    ],
+    "leader": "M116",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S37",
+    "song_name": "Hearts2Hearts - RUDE!",
+    "members": [
+      "M012",
+      "M047",
+      "M035",
+      "M007",
+      "M140",
+      "M079",
+      "M042",
+      "M066"
+    ],
+    "leader": "M066",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S38",
+    "song_name": "ILLIT - Magnetic",
+    "members": [
+      "M028",
+      "M096",
+      "M060",
+      "M134",
+      "M102"
+    ],
+    "leader": "M102",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S39",
+    "song_name": "miss A - Bad Girl, Good Girl",
+    "members": [
+      "M100",
+      "M128",
+      "M069",
+      "M086"
+    ],
+    "leader": "M086",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S40",
+    "song_name": "BLACKPINK - Pink Venom",
+    "members": [
+      "M003",
+      "M017",
+      "M021",
+      "M041"
+    ],
+    "leader": "M041",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S41",
+    "song_name": "KiiiKiii - 404(New Era)",
+    "members": [
+      "M035",
+      "M123",
+      "M053",
+      "M135",
+      "M093"
+    ],
+    "leader": "M093",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S42",
+    "song_name": "Stray Kids - CASE 143",
+    "members": [
+      "M149",
+      "M076",
+      "M142",
+      "M023",
+      "M025",
+      "M134",
+      "M048",
+      "M033"
+    ],
+    "leader": "M033",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S43",
+    "song_name": "TWICE - ONE SPARK",
+    "members": [
+      "M090",
+      "M130",
+      "M041",
+      "M031",
+      "M105",
+      "M113",
+      "M155",
+      "M139",
+      "M112"
+    ],
+    "leader": "M112",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S44",
+    "song_name": "KISS OF LIFE-Who is she",
+    "members": [
+      "M072",
+      "M058",
+      "M020",
+      "M120"
+    ],
+    "leader": "M120",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S45",
+    "song_name": "YENA - Catch Catch",
+    "members": [
+      "M094",
+      "M083",
+      "M008",
+      "M022",
+      "M071",
+      "M065"
+    ],
+    "leader": "M065",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S46",
+    "song_name": "Red Velvet - Feel My Rhythm",
+    "members": [
+      "M149",
+      "M084",
+      "M123",
+      "M093",
+      "M157"
+    ],
+    "leader": "M157",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S47",
+    "song_name": "TXT - MOA Diary",
+    "members": [
+      "M135",
+      "M077",
+      "M085",
+      "M130",
+      "M152"
+    ],
+    "leader": "M152",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S48",
+    "song_name": "ITZY - ICY",
+    "members": [
+      "M041",
+      "M090",
+      "M133",
+      "M017",
+      "M108"
+    ],
+    "leader": "M108",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S49",
+    "song_name": "IVE - BLACKHOLE",
+    "members": [
+      "M005",
+      "M124",
+      "M043",
+      "M006",
+      "M139",
+      "M022"
+    ],
+    "leader": "M022",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S50",
+    "song_name": "STAYC - Bubble",
+    "members": [
+      "M042",
+      "M119",
+      "M155",
+      "M055",
+      "M114",
+      "M096"
+    ],
+    "leader": "M096",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S51",
+    "song_name": "BOYNEXTDOOR - Pretty U（Original: SEVENTEEN）",
+    "members": [
+      "M123",
+      "M076",
+      "M068",
+      "M016",
+      "M157",
+      "M087"
+    ],
+    "leader": "M087",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S52",
+    "song_name": "ATEEZ - Adrenaline",
+    "members": [
+      "M104",
+      "M004",
+      "M085",
+      "M046",
+      "M013",
+      "M121",
+      "M023",
+      "M012"
+    ],
+    "leader": "M012",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S53",
+    "song_name": "fromis_9 - Glass Shoes",
+    "members": [
+      "M107",
+      "M086",
+      "M026",
+      "M073",
+      "M052",
+      "M153",
+      "M088",
+      "M060",
+      "M113"
+    ],
+    "leader": "M113",
+    "duration_sec": 240,
+    "day": 1
+  },
+  {
+    "song_id": "S54",
+    "song_name": "JIHYO - Killin' Me Good",
+    "members": [
+      "M137",
+      "M047",
+      "M012"
+    ],
+    "leader": "M012",
+    "duration_sec": 240,
+    "day": 1
+  }
+]

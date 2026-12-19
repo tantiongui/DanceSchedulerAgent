@@ -1,0 +1,6 @@
+# Install into the existing course Python 3.11 environment.
+gradio==6.33.0
+openai>=1.50,<3
+pydantic>=2.8,<3
+openpyxl>=3.1,<4
+python-dotenv>=1.0,<2
